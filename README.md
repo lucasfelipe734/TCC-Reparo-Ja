@@ -1,4 +1,4 @@
-# TCC Destiny — produto Reparo Já
+# TCC — Reparo Já
 
 Eu participei do TCC da equipe **Destiny**, que propôs a plataforma **Reparo Já** para conectar clientes a profissionais de reparos domésticos. **Quazar** era o nome usado na demonstração do produto. No [estudo de caso](docs/estudo-de-caso.md), descrevo a proposta, os materiais e minha participação.
 
