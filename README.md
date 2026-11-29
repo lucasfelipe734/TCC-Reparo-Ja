@@ -8,6 +8,8 @@ Minha contribuição foi administrativa, visual e de apresentação. Não progra
 
 ## Limites deste repositório
 
-Neste repositório, apresento minha contribuição e o escopo do trabalho em grupo; não atribuo a mim individualmente os diagramas, as telas ou o código. Não encontrei o código-fonte na pasta local.
+Neste repositório, apresento minha contribuição e o escopo do trabalho em grupo; não atribuo a mim individualmente os diagramas, as telas ou o código. Encontrei o [repositório mobile público da equipe](https://github.com/Hitalo-27/Reparo-Ja-Mobile), feito em React Native com TypeScript. O código está disponível no repositório da equipe; não o desenvolvi.
 
-Não republiquei os documentos originais, que contêm nomes de colegas e orientadoras, assinaturas e capturas de tela do trabalho em grupo.
+O app demonstra navegação, telas de cadastro e acesso, catálogo de serviços e conversa. Na versão que analisei, o login e os cadastros não usam autenticação ou persistência em servidor, e o chat mantém mensagens apenas no estado local da tela. Por isso, descrevo-o como protótipo, sem afirmar que é uma plataforma completa em produção.
+
+Não copiei para este portfólio os documentos originais nem os dados de perfil fixos encontrados em telas de demonstração.

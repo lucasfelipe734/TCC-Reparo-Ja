@@ -20,11 +20,15 @@ Na pasta local do TCC, encontrei diagramas de caso de uso, UML e modelo entidade
 
 Nos documentos, encontrei telas de login, cadastro de cliente, cadastro de prestador/empresa e página inicial com catálogo de serviços, além de organogramas e logos da equipe Destiny e da demonstração Quazar. Eu ajudei no design do trabalho em grupo; não reivindico autoria individual de cada tela ou logo.
 
-## Tecnologias e processo registrados
+## Protótipo mobile e tecnologias
 
-Os documentos citam Visual Studio Code, MySQL e Scrum, e também registram os planos de usar React com TypeScript na web, React Native com TypeScript no aplicativo móvel e Oracle Real Application Testing nos testes. Não encontrei material que confirme quais tecnologias chegaram à versão final.
+Os documentos citam Visual Studio Code, MySQL e Scrum, e registram planos de usar React com TypeScript na web e React Native com TypeScript no aplicativo móvel. Além disso, encontrei o [repositório mobile público da equipe](https://github.com/Hitalo-27/Reparo-Ja-Mobile), implementado em React Native com TypeScript e baseado em Expo. O projeto tem navegação entre telas de acesso, cadastro de cliente e prestador, catálogo, conta, contato e conversas.
 
-O documento principal indica `https://github.com/Hitalo-27/Reparo-Ja-Web` como repositório da equipe, mas não consegui abrir esse endereço nem verificar o código. Também não encontrei o código-fonte na pasta local do TCC.
+O código que analisei tem navegação funcional e permite compor mensagens na tela de conversa, mas usa conteúdo de exemplo. O login apenas encaminha para a área restrita, sem validar credenciais; o cadastro de cliente não grava os dados, e o de prestador apenas exibe uma confirmação. As mensagens são mantidas no estado local da tela. Não encontrei integração com API, banco de dados ou serviço de autenticação nessa versão. Assim, apresento o app como protótipo, não como serviço completo em produção.
+
+O documento principal também aponta um repositório web chamado `Reparo-Ja-Web`, mas não consegui verificar esse código. A cópia mobile que consultei está no repositório público da equipe; ela não estava na pasta local do TCC. Na tela “Quem somos” do app, o texto ainda chama Quazar de empresa. Para este portfólio, sigo a correção que registrei com base no projeto: **Destiny** é a empresa/equipe, **Reparo Já** é o produto e **Quazar** foi o nome da demonstração.
+
+Encontrei dados de perfil fixos em telas de demonstração. Não os reproduzi neste portfólio.
 
 ## Minha contribuição
 
