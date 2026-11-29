@@ -26,7 +26,7 @@ Os documentos citam Visual Studio Code, MySQL e Scrum, e registram planos de usa
 
 O código que analisei tem navegação funcional e permite compor mensagens na tela de conversa, mas usa conteúdo de exemplo. O login apenas encaminha para a área restrita, sem validar credenciais; o cadastro de cliente não grava os dados, e o de prestador apenas exibe uma confirmação. As mensagens são mantidas no estado local da tela. Não encontrei integração com API, banco de dados ou serviço de autenticação nessa versão. Assim, apresento o app como protótipo, não como serviço completo em produção.
 
-O documento principal também aponta um repositório web chamado `Reparo-Ja-Web`, mas não consegui verificar esse código. A cópia mobile que consultei está no repositório público da equipe; ela não estava na pasta local do TCC. Na tela “Quem somos” do app, o texto ainda chama Quazar de empresa. Para este portfólio, sigo a correção que registrei com base no projeto: **Destiny** é a empresa/equipe, **Reparo Já** é o produto e **Quazar** foi o nome da demonstração.
+Na tela “Quem somos” do app, o texto ainda chama Quazar de empresa. Para este portfólio, sigo a correção que registrei com base no projeto: **Destiny** é a empresa/equipe, **Reparo Já** é o produto e **Quazar** foi o nome da demonstração.
 
 Encontrei dados de perfil fixos em telas de demonstração. Não os reproduzi neste portfólio.
 
