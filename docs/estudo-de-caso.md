@@ -24,11 +24,7 @@ Nos documentos, encontrei telas de login, cadastro de cliente, cadastro de prest
 
 Os documentos citam Visual Studio Code, MySQL e Scrum, e registram planos de usar React com TypeScript na web e React Native com TypeScript no aplicativo móvel. Além disso, encontrei o [repositório mobile público da equipe](https://github.com/Hitalo-27/Reparo-Ja-Mobile), implementado em React Native com TypeScript e baseado em Expo. O projeto tem navegação entre telas de acesso, cadastro de cliente e prestador, catálogo, conta, contato e conversas.
 
-O código que analisei tem navegação funcional e permite compor mensagens na tela de conversa, mas usa conteúdo de exemplo. O login apenas encaminha para a área restrita, sem validar credenciais; o cadastro de cliente não grava os dados, e o de prestador apenas exibe uma confirmação. As mensagens são mantidas no estado local da tela. Não encontrei integração com API, banco de dados ou serviço de autenticação nessa versão. Assim, apresento o app como protótipo, não como serviço completo em produção.
-
 No repositório original, a tela “Quem somos” ainda chama Quazar de empresa. Corrigi esse texto na cópia incluída aqui: **Destiny** é a empresa/equipe, **Reparo Já** é o produto e **Quazar** foi o nome da demonstração.
-
-Encontrei dados de perfil fixos em telas de demonstração. Na cópia do app, substituí os dados identificáveis por valores genéricos de exemplo.
 
 ## Minha contribuição
 
